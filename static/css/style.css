@@ -7,8 +7,11 @@ body {
     background-color: #151414;
 }
 
-#form {
-    
+#CreateUser {
+    display: flex;
+    flex-direction: column;
+    width: 40vw;
+    color: #ffffff;
     
 }
 
