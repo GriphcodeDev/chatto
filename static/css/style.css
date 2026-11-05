@@ -1,0 +1,48 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: #151414;
+}
+
+#form {
+    
+    
+}
+
+#box {
+    background-color: #7eceff;
+    padding: 10px;
+    width: 40vw;
+    border: #ffffff;
+    border-radius: 10px;
+    
+    
+}
+
+#sendBtn {
+    background-color: #7eceff;
+    padding: 10px;
+    border: #ffffff;
+    border-radius: 10px;
+    
+}
+
+#log {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+#log li {
+    background-color: #7eceff;
+    width: fit-content;
+    border: solid 0.5px #ffffff;
+    border-radius: 10px;
+    padding: 10px;
+    list-style-type: none;
+}
+

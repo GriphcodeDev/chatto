@@ -14,12 +14,9 @@ async def ws_endpoint(websocket: WebSocket):
         while True:
             message = await websocket.receive_text()
             await websocket.send_text(message)
-            print(message)
-
-            for connection in con:
-                await connection.send_text(message)
+            print(message)       
     except WebSocketDisconnect:
-        await connection.remove(message)
+        await con.remove()
 
 
 
