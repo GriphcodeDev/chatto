@@ -1,5 +1,6 @@
 const User = document.getElementById("Username");
 const Btn = document.getElementById("CreateBtn");
+const ShowUser = document.getElementById("reginfo");
 
 
 Btn.addEventListener("click", function() {
@@ -17,3 +18,6 @@ Btn.addEventListener("click", function() {
 User.addEventListener("keypress", function(){
     console.log(User.value.length)
 })
+
+
+ShowUser.innerHTML = localStorage.getItem("Username");

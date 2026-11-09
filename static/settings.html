@@ -7,12 +7,27 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+<header>
+  <nav>
+    <ul>
+      <li><a href="/">Chats</a></li>
+      <li><a href="settings.html">Settings</a></li>
+    </ul>
+  </nav>
+</header>
+
+
     <form id="CreateUser" action="">
         <label for="">Username</label>
         <input type="text" name="Username" id="Username">
         <button id="CreateBtn">Create</button>
     </form>
 
+
+    <div>
+        <h1 style="color: white;">You are registered as:</h1>
+        <h3 style="color: white;" id="reginfo"></h3>
+    </div>
 
     <script src="js/settings.js"></script>
 </body>

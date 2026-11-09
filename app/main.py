@@ -6,8 +6,8 @@ app = FastAPI()
 
 con: list[WebSocket] = []
 
-@app.websocket("/ws")
-async def ws_endpoint(websocket: WebSocket):
+@app.websocket("/ws/{username}")
+async def ws_endpoint(websocket: WebSocket, username: str):
     await websocket.accept()
     con.append(websocket)
 
@@ -15,11 +15,16 @@ async def ws_endpoint(websocket: WebSocket):
     try:
         while True:
             message = await websocket.receive_text()
+
+            data = {
+                "username": username,
+                "message": message
+            }
             
             for client in con.copy():
                 try: 
-                    await client.send_text(message)
-                except (WebSocketDisconnect):
+                    await client.send_json(data)
+                except (WebSocketDisconnect, RuntimeError, OSError):
                     if client in con:
                         con.remove(client)       
     except WebSocketDisconnect:
