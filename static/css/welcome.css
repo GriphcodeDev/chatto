@@ -66,6 +66,8 @@ header {
     gap: 10px;
 }
 
+
+
 nav ul {
    display: flex;
    flex-direction: row;

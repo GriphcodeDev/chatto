@@ -18,9 +18,6 @@ ws.onmessage = (event) => {
   li.append(name, message);
       
   log.appendChild(li);
-
-  
-
 };
 
 document.getElementById("form").onsubmit = (e) => {

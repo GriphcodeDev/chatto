@@ -20,6 +20,7 @@ async def ws_endpoint(websocket: WebSocket, username: str):
                 "username": username,
                 "message": message
             }
+
             
             for client in con.copy():
                 try: 
