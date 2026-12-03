@@ -4,30 +4,53 @@
 <meta charset="utf-8">
 <title>Chatto</title>
 <link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/icons.css">
 </head>
 <body>
 <header>
-  <nav>
-    <ul class="left-nav">
-      <button class="nav-btn"><a href="/"><img src="/glyphs/message-solid-full.svg" width="30" style="filter: invert();" alt=""></a></button>
-    </ul>
-    <ul class="right-nav">
-      <button class="nav-btn"><a href="settings.html"><img src="/glyphs/gear-solid-full.svg" width="30" style="filter: invert();" alt=""></a></button>
-    </ul>
-  </nav>
+    <nav>
+        <ul>
+            <li>
+                <a class="nav-btn" href="/">
+                    <span class="icon icon-message" aria-hidden="true"></span>
+                    Chat
+                </a>
+            </li>
+
+            <li>
+                <a class="nav-btn" href="/friends">
+                    <span class="icon icon-users" aria-hidden="true"></span>
+                    Friends
+                </a>
+            </li>
+        </ul>
+
+        <ul>
+            <li>
+                <a class="nav-btn" href="settings.html" aria-label="Settings">
+                    <span class="icon icon-gear" aria-hidden="true"></span>
+                </a>
+            </li>
+        </ul>
+    </nav>
 </header>
 
 
 
 
-<ul id="log">
-  <p style="color: white;" id="user"></p>
-</ul>
+<div id="log">
+  <p id="user"></p>
+</div>
 
 
 <form id="form">
-  <input id="box" autocomplete="on" placeholder="Type a message">
-  <button id="sendBtn">→</button>
+  <input id="box" autocomplete="off" placeholder="Type a message">
+
+  <button id="sendBtn" type="submit">
+        <span class="icon icon-paper-plane">
+        Send
+  </button>
+
 </form>
 <script src="js/websocket.js"></script>
 </body>

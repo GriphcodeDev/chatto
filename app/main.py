@@ -1,6 +1,7 @@
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse
+from datetime import datetime, timezone
 
 app = FastAPI()
 
@@ -18,7 +19,8 @@ async def ws_endpoint(websocket: WebSocket, username: str):
 
             data = {
                 "username": username,
-                "message": message
+                "message": message,
+                "time": datetime.now(timezone.utc).isoformat()
             }
 
             

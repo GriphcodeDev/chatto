@@ -5,29 +5,50 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Chatto // Settings</title>
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/settings.css"
+    <link rel="stylesheet" href="css/icons.css">
 </head>
 <body>
 <header>
-  <nav>
-    <ul>
-      <li><a href="/">Chats</a></li>
-      <li><a href="settings.html">Settings</a></li>
-    </ul>
-  </nav>
+    <nav>
+        <ul>
+            <li>
+                <a class="nav-btn" href="/">
+                    <span class="icon icon-message" aria-hidden="true"></span>
+                    Chat
+                </a>
+            </li>
+
+            <li>
+                <a class="nav-btn" href="/friends">
+                    <span class="icon icon-users" aria-hidden="true"></span>
+                    Friends
+                </a>
+            </li>
+        </ul>
+
+        <ul>
+            <li>
+                <a class="nav-btn" href="settings.html" aria-label="Settings">
+                    <span class="icon icon-gear" aria-hidden="true"></span>
+                </a>
+            </li>
+        </ul>
+    </nav>
 </header>
 
 
-    <form id="CreateUser" action="">
-        <label for="">Username</label>
-        <input type="text" name="Username" id="Username">
-        <button id="CreateBtn">Create</button>
-    </form>
+    <main>
+       
+        
+
+            
+    </main>    
+    
 
 
-    <div>
-        <h1 style="color: white;">You are registered as:</h1>
-        <h3 style="color: white;" id="reginfo"></h3>
-    </div>
+   
+
 
     <script src="js/settings.js"></script>
 </body>

@@ -8,16 +8,39 @@ const ws = new WebSocket(url);
 
 ws.onmessage = (event) => {
   const data = JSON.parse(event.data);
-  const li = document.createElement("li");
+  const Outgoing = data.username === username;
+
+  const time = new Date(data.timestamp).toLocaleTimeString("sv-SE", {
+    hour: "2-digit",
+    minute: "2-digit"
+  });
+ 
+
+
+  console.log(Outgoing)
+  const bubble = document.createElement("div");
+  bubble.classList.add("message");
+  
+ console.log("Received:", data);
+    console.log("Timestamp:", data.time);
+  
+  bubble.classList.add(Outgoing ? "outgoing" : "incoming")
   const name = document.createElement("strong");
   name.textContent = `${data.username}:`;
 
   const message = document.createElement("span");
   message.textContent = data.message;
+  const timestamp = document.createElement("span");
+  timestamp.classList.add("message-time");
+  timestamp.textContent = time;
 
-  li.append(name, message);
+  
+
+
+  bubble.append(name, message, timestamp);
       
-  log.appendChild(li);
+  log.appendChild(bubble);
+  log.scrollTop = log.scrollHeight;
 };
 
 document.getElementById("form").onsubmit = (e) => {

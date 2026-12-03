@@ -1,0 +1,99 @@
+
+/* Base icon styling */
+.icon {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+
+    background-color: currentColor;
+
+    mask-image: var(--icon);
+    mask-size: contain;
+    mask-position: center;
+    mask-repeat: no-repeat;
+}
+
+/* Icon sizes */
+.icon-sm { width: 16px; height: 16px; }
+.icon-md { width: 20px; height: 20px; }
+.icon-lg { width: 24px; height: 24px; }
+.icon-xl { width: 32px; height: 32px; }
+
+/* Glyphs */
+.icon-bell-slash {
+    --icon: url("../glyphs/bell-slash-solid-full.svg");
+}
+
+.icon-bell {
+    --icon: url("../glyphs/bell-solid-full.svg");
+}
+
+.icon-download {
+    --icon: url("../glyphs/download-solid-full.svg");
+}
+
+.icon-eye-slash {
+    --icon: url("../glyphs/eye-slash-solid-full.svg");
+}
+
+.icon-eye {
+    --icon: url("../glyphs/eye-solid-full.svg");
+}
+
+.icon-fingerprint {
+    --icon: url("../glyphs/fingerprint-solid-full.svg");
+}
+
+.icon-flask {
+    --icon: url("../glyphs/flask-solid-full.svg");
+}
+
+.icon-gear {
+    --icon: url("../glyphs/gear-solid-full.svg");
+}
+
+.icon-hammer {
+    --icon: url("../glyphs/hammer-solid-full.svg");
+}
+
+.icon-inbox {
+    --icon: url("../glyphs/inbox-solid-full.svg");
+}
+
+.icon-language {
+    --icon: url("../glyphs/language-solid-full.svg");
+}
+
+.icon-message {
+    --icon: url("../glyphs/message-solid-full.svg");
+}
+
+.icon-moon {
+    --icon: url("../glyphs/moon-solid-full.svg");
+}
+
+.icon-paper-plane {
+    --icon: url("../glyphs/paper-plane-solid-full.svg");
+}
+
+.icon-plus {
+    --icon: url("../glyphs/plus-solid-full.svg");
+}
+
+.icon-sun {
+    --icon: url("../glyphs/sun-solid-full.svg");
+}
+
+.icon-user-secret {
+    --icon: url("../glyphs/user-secret-solid-full.svg");
+}
+
+.icon-user-shield {
+    --icon: url("../glyphs/user-shield-solid-full.svg");
+}
+
+.icon-users {
+    --icon: url("../glyphs/users-solid-full.svg");
+}
+
