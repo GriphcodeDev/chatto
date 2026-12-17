@@ -1,6 +1,8 @@
 from fastapi import FastAPI, WebSocket, WebSocketDisconnect
 from fastapi.staticfiles import StaticFiles
 from fastapi.responses import HTMLResponse
+from app.encryption import encrypt_message, decrypt_message
+
 
 app = FastAPI()
 
@@ -16,10 +18,19 @@ async def ws_endpoint(websocket: WebSocket, username: str):
         while True:
             message = await websocket.receive_text()
 
+            encrypted = encrypt_message(message)
+            decrypted = decrypt_message(encrypted)
+
+            print("orgin", encrypted)
+            print("decrypted", decrypted)
+
             data = {
                 "username": username,
-                "message": message
+                "message": decrypted,
+                "token": decrypted + encrypted
             }
+
+            print(data)
 
             
             for client in con.copy():
