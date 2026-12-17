@@ -1,0 +1,126 @@
+:root {
+    /* Backgrounds */
+    --background: #0A0F0D;
+    --sidebar: #111A15;
+    --surface: #1A2921;
+    --border: #263B30;
+
+    /* Text */
+    --text: #D9F5E5;
+    --text-muted: #8CA99A;
+
+    /* Buttons */
+    --primary: #205C3B;
+    --primary-hover: #2B754B;
+    --primary-active: #19492F;
+
+    --secondary: #1A2921;
+    --secondary-hover: #263B30;
+    --danger: #382020;
+    --danger-text: #F87171;
+    /* Indicators */
+    --accent: #4ADE80;
+    --online: #22C55E;
+
+
+    /* Inputs */
+    --input-bg: #111A15;
+    
+    --input-border: #263B30;
+    --input-hover: #365443;
+    --input-focus: #4ADE80;
+    --input-placeholder: #8CA99A;
+
+    --input-disabled: #0D1410;
+    --input-error: #F87171;
+
+    /* Message bubles */
+    --message-incoming: #1A2921;
+    --message-outgoing: #205C3B;
+
+    --message-incoming-border: #263B30;
+    --message-outgoing-border: #2B754B;
+
+    --message-text: #D9F5E5;
+    --message-timestamp: #8CA99A;
+
+    --message-read: #4ADE80;
+}
+
+main {
+    padding: 10px;
+}
+
+.Settings {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    justify-content: left;
+    align-items: first baseline;
+    margin: 10px;
+    color: white;
+    border: 1px var(--border);
+    border-radius: 10px;
+    background-color: var(--message-incoming);
+    width: 50vw;
+    padding: 20px;
+    
+    
+}
+
+.Settings h1 {
+    margin: 10px;
+}
+
+.Settings input {
+    border: 1px solid var(--input-border);
+    border-radius: 5px;
+    background-color: var(--input-bg);
+    text-align: center;
+    color: var(--text);
+    padding: 5px;
+    margin: 5px;
+}
+
+.Settings .notify-box {
+    width: 20px;
+    height: 20px;
+
+
+
+}
+
+.Settings #light-mode {
+    border: var(--border);
+    border-radius: 5px;
+    background-color: var(--input-bg);
+    color: var(--text);
+    width: 100px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5px;
+}
+
+.Settings #dark-mode {
+    border: var(--border);
+    border-radius: 5px;
+    background-color: var(--input-bg);
+    color: var(--text);
+    width: 100px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2.5px;
+}
+
+#light-mode:active {
+    transform: scale(1.1);
+}
+
+#dark-mode:active {
+    transform: scale(1.1);
+}
+
